@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Flash95xsmp.aternos.me",
-    "port": 18998,
+    "ip": "grazexsmp.aternos.me",
+    "port": 44210,
     "version": "1.20.1",
     "try-creative": false,
     "status-check": "auto"
